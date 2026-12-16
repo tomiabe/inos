@@ -41,4 +41,4 @@ The site code itself is under the MIT License. See `LICENSE`.
 - Colours, spacing, type scale and font families live in the `:root` token block at the top of `assets/styles.css`. The values match the Doop canvas the design was built on.
 - The tester starts at 88 px on desktop, 56 px on tablet and 38 px on mobile. These defaults are set with the `--sample-size` custom property near the bottom of the stylesheet.
 - The licensing form prepares a copyable draft locally and does not send anything. Connect it to a form endpoint or mail service once a licensing address is ready.
-- Before publishing, point `og:image` at the live https address of `assets/og.jpg`.
+- The canonical URL and `og:image` point at https://tomiabe.github.io/inos/. Update them if the site moves to another address.
