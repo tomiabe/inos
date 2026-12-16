@@ -1,0 +1,15 @@
+Inos Display
+Copyright (c) 2026 Tomi Abe. All rights reserved.
+
+Inos Display is a proprietary typeface. The WOFF2 files in this folder are
+bundled only so that this specimen website can render the typeface in a
+browser.
+
+No permission is granted to copy, redistribute, sublicense, modify, or use
+Inos Display in any product, publication, application, or website, in whole
+or in part, without a written licence from the copyright holder.
+
+The original TTF masters and editable sources are not part of this
+repository and are not published.
+
+Licensing enquiries: use the licensing form on the specimen website.
