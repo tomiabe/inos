@@ -26,7 +26,7 @@ Then visit http://localhost:4173.
 
 ## Fonts and licensing
 
-Inos Display is proprietary. The WOFF2 files in `fonts/` are bundled only so this site can render the typeface in a browser. They are not licensed for reuse, redistribution, or use in any other project. The original TTF masters and editable sources are not published. See `fonts/LICENSE-InosDisplay.txt`.
+Inos Display is proprietary. The WOFF2 files in `fonts/` are build 0.911 of the face and are bundled only so this site can render the typeface in a browser. They are not licensed for reuse, redistribution, or use in any other project. The original TTF masters and editable sources are not published. See `fonts/LICENSE-InosDisplay.txt`.
 
 Supporting fonts and icons:
 

@@ -2,20 +2,20 @@
    Design tokens and layout follow the Doop canvas "Inos Typeface Website". */
 
 /* Inos Display: proprietary typeface. See fonts/LICENSE-InosDisplay.txt */
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Light.woff2") format("woff2"); font-weight: 300; font-style: normal; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-LightItalic.woff2") format("woff2"); font-weight: 300; font-style: italic; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-MediumItalic.woff2") format("woff2"); font-weight: 500; font-style: italic; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-SemiBoldItalic.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-BoldItalic.woff2") format("woff2"); font-weight: 700; font-style: italic; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-ExtraBold.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-ExtraBoldItalic.woff2") format("woff2"); font-weight: 800; font-style: italic; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Black.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: swap}
-@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-BlackItalic.woff2") format("woff2"); font-weight: 900; font-style: italic; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Light.woff2?v=0911") format("woff2"); font-weight: 300; font-style: normal; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-LightItalic.woff2?v=0911") format("woff2"); font-weight: 300; font-style: italic; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Regular.woff2?v=0911") format("woff2"); font-weight: 400; font-style: normal; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Italic.woff2?v=0911") format("woff2"); font-weight: 400; font-style: italic; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Medium.woff2?v=0911") format("woff2"); font-weight: 500; font-style: normal; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-MediumItalic.woff2?v=0911") format("woff2"); font-weight: 500; font-style: italic; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-SemiBold.woff2?v=0911") format("woff2"); font-weight: 600; font-style: normal; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-SemiBoldItalic.woff2?v=0911") format("woff2"); font-weight: 600; font-style: italic; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Bold.woff2?v=0911") format("woff2"); font-weight: 700; font-style: normal; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-BoldItalic.woff2?v=0911") format("woff2"); font-weight: 700; font-style: italic; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-ExtraBold.woff2?v=0911") format("woff2"); font-weight: 800; font-style: normal; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-ExtraBoldItalic.woff2?v=0911") format("woff2"); font-weight: 800; font-style: italic; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-Black.woff2?v=0911") format("woff2"); font-weight: 900; font-style: normal; font-display: swap}
+@font-face {font-family: "Inos Display"; src: url("../fonts/InosDisplay-BlackItalic.woff2?v=0911") format("woff2"); font-weight: 900; font-style: italic; font-display: swap}
 
 /* Switzer Variable: UI and body text. Free licence via Fontshare. */
 @font-face {font-family: "Switzer Variable"; src: url("../fonts/Switzer-Variable.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap}
